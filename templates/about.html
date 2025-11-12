@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Web App - About</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <h1>🌐 My Web App</h1>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <section class="hero">
+            <h2>About This App</h2>
+        </section>
+
+        <section class="content">
+            <h3>What is this?</h3>
+            <p>This is a simple Flask web application that demonstrates:</p>
+            <ul>
+                <li>✅ Routing and templates</li>
+                <li>✅ Static files (CSS & JavaScript)</li>
+                <li>✅ RESTful API endpoints</li>
+                <li>✅ Form handling</li>
+                <li>✅ JSON responses</li>
+            </ul>
+
+            <h3>Technology Stack</h3>
+            <div class="tech-stack">
+                <span class="badge">Python 3</span>
+                <span class="badge">Flask</span>
+                <span class="badge">HTML5</span>
+                <span class="badge">CSS3</span>
+                <span class="badge">JavaScript</span>
+            </div>
+
+            <h3>Features</h3>
+            <ul>
+                <li>📝 Visitor guestbook</li>
+                <li>🔄 Real-time updates</li>
+                <li>🎨 Responsive design</li>
+                <li>⚡ Fast and lightweight</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>Built with ❤️ using Flask</p>
+        </div>
+    </footer>
+</body>
+</html>
